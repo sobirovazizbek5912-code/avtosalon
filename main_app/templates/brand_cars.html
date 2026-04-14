@@ -1,0 +1,10 @@
+<h1>{{ brand.name }}</h1>
+
+{% for c in cars %}
+    <a href="/car/{{ c.id }}/">{{ c.name }}</a><br>
+{% endfor %}
+
+<br>
+<a href="javascript:history.back()" class="btn btn-secondary">
+    Ortga
+</a>
